@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete your account — 4M</title>
+<meta name="description" content="Permanently delete your 4M account and all associated data — in the app or by request, without reinstalling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="bg"></div><div class="grain"></div>
+
+<header>
+  <div class="head-in">
+    <a class="brand" href="privacy.html">
+      <span class="mark"><svg viewBox="0 0 24 24"><path d="M20.6 6.7h-1.3V5.3a1.3 1.3 0 0 0-2.6 0v1.4h-1.4V5.3a1.3 1.3 0 0 0-2.6 0v5.4H11.3V5.3a1.3 1.3 0 0 0-2.6 0v1.4H7.3V5.3a1.3 1.3 0 0 0-2.6 0v1.4H3.4a1.3 1.3 0 0 0 0 2.6h1.3v1.4a1.3 1.3 0 0 0 2.6 0v-1.4h1.4v1.4a1.3 1.3 0 0 0 2.6 0v5.4a1.3 1.3 0 0 0 2.6 0v-1.4h1.4v1.4a1.3 1.3 0 0 0 2.6 0v-1.4h1.3a1.3 1.3 0 0 0 0-2.6h-1.3v-1.4a1.3 1.3 0 0 0-2.6 0v1.4h-1.4v-1.4a1.3 1.3 0 0 0-2.6 0V9.3h1.4v1.4a1.3 1.3 0 0 0 2.6 0V9.3h1.3a1.3 1.3 0 0 0 0-2.6z"/></svg></span>
+      <span><b>4M</b><span>Train smart</span></span>
+    </a>
+    <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="delete-account.html" aria-current="page">Delete account</a>
+    </nav>
+    <a class="head-cta" data-cfg="supportEmail" href="#">Contact</a>
+  </div>
+</header>
+<div id="progress"></div>
+
+<div class="hero">
+  <span class="eyebrow"><i></i> Legal · Data deletion</span>
+  <h1>Delete your account</h1>
+  <p class="lede">Two equivalent ways to permanently erase your 4M account and every record tied to it. You do not need to reinstall or even still have the app.</p>
+  <div class="meta">
+    <span class="chip">Processed within <b data-cfg="deletionDays">30</b> days</span>
+    <span class="chip">No fee</span>
+    <span class="chip">Irreversible</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <aside><div class="toc"><h4>On this page</h4><div class="toc-body"></div></div></aside>
+  <main>
+
+    <section id="in-app">
+      <h2><span class="n">01</span> Fastest: inside the app<button class="cp" title="Copy link">🔗</button></h2>
+      <div class="steps">
+        <div class="step"><div><b>Open 4M and sign in</b><span>Use the account you want to delete.</span></div></div>
+        <div class="step"><div><b>Go to Profile → Settings</b><span>Bottom navigation, rightmost tab, then the Settings row.</span></div></div>
+        <div class="step"><div><b>Tap “Delete Account”</b><span>In the Account actions section at the bottom.</span></div></div>
+        <div class="step"><div><b>Confirm</b><span>Deletion starts immediately: cloud records, local data and pending uploads are removed.</span></div></div>
+      </div>
+      <div class="note good"><span class="ic">✓</span><div><span class="t">Immediate</span><p>In-app deletion removes your data from active systems right away and signs you out. Residual copies in encrypted backups roll off within <span data-cfg="deletionDays">30</span> days.</p></div></div>
+    </section>
+
+    <section id="request">
+      <h2><span class="n">02</span> Without the app: send a request<button class="cp" title="Copy link">🔗</button></h2>
+      <p>Fill this in and we will delete the account tied to that email. Use the address you registered with — it is how we verify ownership.</p>
+      <form id="del-form" novalidate>
+        <div class="field">
+          <label for="del-email">Your contact email *</label>
+          <input id="del-email" type="email" placeholder="you@example.com" autocomplete="email">
+          <div class="err" id="err-email">Enter a valid email address.</div>
+        </div>
+        <div class="field">
+          <label for="del-account">Account email (if different)</label>
+          <input id="del-account" type="email" placeholder="Leave empty if the same" autocomplete="email">
+          <div class="err" id="err-account">Enter a valid email address or leave this empty.</div>
+        </div>
+        <div class="field">
+          <label for="del-reason">Reason</label>
+          <select id="del-reason">
+            <option>No longer using the app</option>
+            <option>Privacy concerns</option>
+            <option>Created a duplicate account</option>
+            <option>Missing features</option>
+            <option>Technical problems</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="del-note">Anything else (optional)</label>
+          <textarea id="del-note" placeholder="Optional details that help us verify ownership or improve the app."></textarea>
+        </div>
+        <label class="check"><input id="del-agree" type="checkbox">
+          <span>I am the owner of this account and I understand that deletion is permanent and cannot be undone.</span></label>
+        <div class="err" id="err-agree">Please confirm ownership to continue.</div>
+        <div class="row">
+          <button class="btn primary" id="del-submit" type="submit">Prepare deletion request</button>
+          <a class="btn ghost" href="privacy.html">Read privacy policy</a>
+        </div>
+      </form>
+
+      <div id="done">
+        <div class="note good"><span class="ic">✓</span><div><span class="t">Request ready</span><p>Send it with your email app, or copy the text and mail it manually to <a class="inline" data-cfg="supportEmail" href="#">support</a>. Both are equally valid.</p></div></div>
+        <pre id="del-preview"></pre>
+        <div class="row">
+          <a class="btn primary" id="del-mail" href="#">Open email app</a>
+          <button class="btn ghost" id="del-copy" type="button">Copy request text</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope">
+      <h2><span class="n">03</span> What is deleted, what is kept<button class="cp" title="Copy link">🔗</button></h2>
+      <div class="grid2">
+        <div class="card ok"><h4>Permanently deleted</h4><ul>
+          <li>Account and login credentials</li>
+          <li>Display name and avatar image</li>
+          <li>Body metrics and all measurements</li>
+          <li>Injury and health flags</li>
+          <li>Full workout history and statistics</li>
+          <li>Training plans and custom workouts</li>
+          <li>Questionnaire answers and preferences</li>
+          <li>All local data on the device</li>
+        </ul></div>
+        <div class="card no"><h4>Retained</h4><ul>
+          <li>Store transaction records — kept by Google and by us as required by tax and accounting law; they contain no training or health data</li>
+          <li>Support correspondence, up to 24 months</li>
+          <li>Anonymous crash diagnostics, up to 90 days</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <h2><span class="n">04</span> Timeline<button class="cp" title="Copy link">🔗</button></h2>
+      <div class="tw"><table>
+        <thead><tr><th>When</th><th>What happens</th></tr></thead>
+        <tbody>
+          <tr><td><b>Immediately</b></td><td>In-app deletion executes; email requests are acknowledged</td></tr>
+          <tr><td><b>Within 3 business days</b></td><td>We confirm an email request and verify ownership</td></tr>
+          <tr><td><b>Within 30 days</b></td><td>All personal data purged from active systems</td></tr>
+          <tr><td><b>Backup cycle</b></td><td>Encrypted backup copies expire and roll off</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="subscription">
+      <h2><span class="n">05</span> Cancel your subscription too<button class="cp" title="Copy link">🔗</button></h2>
+      <div class="note stop"><span class="ic">⛔</span><div><span class="t">Deleting the account does not stop billing</span><p>Subscriptions are managed by Google Play, not by 4M. Cancel separately, or the subscription may keep renewing.</p></div></div>
+      <div class="steps">
+        <div class="step"><div><b>Open Google Play</b><span>On the device where you purchased.</span></div></div>
+        <div class="step"><div><b>Profile icon → Payments &amp; subscriptions → Subscriptions</b><span>Top-right avatar in the Play Store.</span></div></div>
+        <div class="step"><div><b>Select 4M → Cancel subscription</b><span>Access continues until the end of the paid period.</span></div></div>
+      </div>
+    </section>
+
+    <section id="other-rights">
+      <h2><span class="n">06</span> Other data requests<button class="cp" title="Copy link">🔗</button></h2>
+      <p>The same address handles access, correction, JSON export, restriction and objection requests under GDPR and equivalent laws. See <a class="inline" href="privacy.html#rights">Your rights</a>. Contact: <a class="inline" data-cfg="supportEmail" href="#">support</a>.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="foot">
+    <div><h5>4M</h5><p>Strength training with progressive overload, recovery awareness and honest progress tracking.</p></div>
+    <div><h5>Legal</h5><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-account.html">Delete account</a></div>
+    <div><h5>Contact</h5><a data-cfg="supportEmail" href="#">support</a><a href="privacy.html#rights">Data rights</a></div>
+  </div>
+  <div class="legal-line">© <span data-year>2026</span> 4M · Version <span data-cfg="legalVersion">2.0</span></div>
+</footer>
+
+<button id="top" aria-label="Back to top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>
