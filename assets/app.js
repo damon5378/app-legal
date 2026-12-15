@@ -1,9 +1,9 @@
 /* ── Единственное место, где нужно поменять свои данные ───────────── */
 window.FOURM_CONFIG = {
   appName: '4M',
-  supportEmail: 'support@4m.app',          // ← ЗАМЕНИ на реальный ящик
-  siteUrl: 'https://USERNAME.github.io/4m-legal', // ← ЗАМЕНИ на свой URL
-  aiProviderName: 'a third-party large-language-model provider', // ← впиши название провайдера
+  supportEmail: 'agorusi53@gmail.com',          // ← ЗАМЕНИ на реальный ящик
+  siteUrl: 'https://damon5378.github.io/app-legal/', // ← ЗАМЕНИ на свой URL
+  aiProviderName: 'Gemini/Groq', // ← впиши название провайдера
   legalVersion: '2.0',
   effectiveDate: '15 December 2026',
   deletionDays: 30
